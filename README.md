@@ -31,3 +31,4 @@ Each idea has a status at the top of its file:
 | Idea | Status | Pitch |
 |---|---|---|
 | [Linen & Legends](linen-and-legends.md) | building | A mummy helps fairytale characters to win back their human body. Family project. |
+| Bridgeheads | discussing | Conquest puzzle where every level changes one rule |

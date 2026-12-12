@@ -17,15 +17,16 @@ Drag troops between towers to conquer a map, but every level changes one rule, s
 ## Core loop
 
 1. Look at the map and work out this level's rule.
-2. Drag from one of your towers to another to send half of its troops along a lane.
-3. Towers grow troops over time. Take a tower by arriving with more troops than it holds.
-4. Win by capturing the enemy towers before they take yours.
+2. Drag from one of your towers to a neighbouring tower to make a standing link. While the link stands, the tower streams troops along the lane, one at a time.
+3. Each tower can hold only a few links (its link slots). Tap a link to cut it and free the slot.
+4. Towers grow troops over time. Take a tower by streaming in more troops than it holds. Streams meeting head-on on a lane destroy each other one for one.
+5. Win by capturing the enemy towers before they take yours.
 
-Sending troops costs something: the tower you sent them from is left weaker until it regrows, so attacking is a risk and the opponent can punish it.
+Streaming costs something: a linked tower drains while it feeds the link, so where you point your few links is the real decision, and the opponent can punish a drained tower.
 
 ## Platform and controls
 
-Phone first, portrait, touch only. One gesture: drag from tower to tower. No selection boxes, no menus during play. Test on a real phone from the first prototype.
+Phone first, portrait, touch only. One gesture: drag from tower to tower to link, tap a link to cut it. No selection boxes, no menus during play. Test on a real phone from the first prototype.
 
 ## Look and sound
 
@@ -72,3 +73,9 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 - Every rule gets a written counter and a visual explanation before it is built.
 - About three levels per rule.
 - The levels 1 to 4 phone test is the gate: no rule 5 onward until the core loop is fun on its own.
+
+2026-12-12, from screenshots of the reference game:
+- Switched the core loop from "send half once" to standing links that stream troops, with a limited number of link slots per tower. Where to point your links becomes the puzzle.
+- Ideas worth taking (mechanics only, not the look): lanes coloured by the owner using them; rivers with single bridges as natural chokepoints; "+2" gates on a lane that add troops passing through; more than one enemy colour; neutral objectives that charge up and fire.
+- Candidate rules for the ladder: gates on lanes (+2), charging objectives, link slots that grow with troop count.
+- Still left out: coins, gems, random rewards, ads, bought missiles, endless level numbers.

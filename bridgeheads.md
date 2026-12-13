@@ -79,3 +79,8 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 - Ideas worth taking (mechanics only, not the look): lanes coloured by the owner using them; rivers with single bridges as natural chokepoints; "+2" gates on a lane that add troops passing through; more than one enemy colour; neutral objectives that charge up and fire.
 - Candidate rules for the ladder: gates on lanes (+2), charging objectives, link slots that grow with troop count.
 - Still left out: coins, gems, random rewards, ads, bought missiles, endless level numbers.
+
+2026-12-13, phone test of levels 1 to 4 (prototype build 2 on iPhone 15 Plus): GO.
+- Build 1 frustrations: linking took two or three tries, and troops could not be seen moving along a link. Build 2 fixed both (a drag now links within about twice the old distance, with a ring on the target tower; troops are white with a coloured ring). Lance: "That played better".
+- The core loop is fun enough to continue past the prototype. Rules 5 onward may now be built.
+- Next: Lance creates TydeWhatMay/bridgeheads on GitHub and the local repo is pushed; TestFlight waits on registering eu.tydewhatmay.bridgeheads and the App Store Connect app.

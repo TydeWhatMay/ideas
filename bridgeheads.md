@@ -1,8 +1,8 @@
-# Bridgeheads
+# Saltways (working title was Bridgeheads)
 
-Status: discussing
+Status: prototype
 Added: 2026-12-12 by Lance
-Repo: none yet
+Repo: [TydeWhatMay/saltways](https://github.com/TydeWhatMay/saltways) (local folder `../bridgeheads/`)
 
 ## Pitch
 
@@ -100,3 +100,8 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 - Later, once the game has players: paid level packs, one per new rule (6 to 9 levels each). A Steam version is possible later as a paid game.
 - Apple's cut is the same 15% on a paid download or an in-app purchase (Small Business Program), so the fee did not decide this. EU alternative payments were considered and not worth the extra fees and paperwork at this size.
 - For the next PRD: the end of chapter 1 must feel like a natural stopping point, and the game needs in-app purchase support (a Godot plugin or a small native StoreKit bridge), restore purchases, and an App Store Connect product.
+
+2026-12-13: Chapter size: about 20 levels per chapter.
+- A chapter is a group of islands built around one or two rules. Per rule roughly: introduce 2, twist 3, combine 3, master 2, plus chapter openers and finales.
+- Launch target: 5 chapters, about 100 levels. Chapter 1 (basics plus tides) is the free chapter, about a fifth of the game. Later level packs add a chapter each.
+- Consequence for the next PRD: about 100 hand-made levels is the bulk of the work, so it needs level tooling: a simple level editor and a solver or checker that proves a level can be won and records the winning line for the tests.

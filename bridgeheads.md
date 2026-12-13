@@ -94,3 +94,9 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 2026-12-13: Name: Saltways (chosen, pending a trademark check).
 - Web search 2026-12-13 found no game, app or mark called Saltways. Rejected: Tidewright (three tide games already use it, one on Google Play) and Causeway (a Steam game of that name, plus a studio and business apps).
 - Still to do before committing: EUIPO eSearch / TMview, USPTO, and a search in the App Store app itself.
+
+2026-12-13: Money: free first chapter, one-time unlock.
+- Free download with the first chapter (about 10 to 12 levels) playable in full. One purchase (around EUR 3.99 to 4.99) unlocks every island. No ads, no tracking, no consumables, no coins or gems.
+- Later, once the game has players: paid level packs, one per new rule (6 to 9 levels each). A Steam version is possible later as a paid game.
+- Apple's cut is the same 15% on a paid download or an in-app purchase (Small Business Program), so the fee did not decide this. EU alternative payments were considered and not worth the extra fees and paperwork at this size.
+- For the next PRD: the end of chapter 1 must feel like a natural stopping point, and the game needs in-app purchase support (a Godot plugin or a small native StoreKit bridge), restore purchases, and an App Store Connect product.

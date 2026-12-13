@@ -90,3 +90,7 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 - Fits the existing Tidegate level and the TydeWhatMay name, and stands apart from the war games in this genre and from the reference game's look.
 - Rule ideas in this setting: rivers or channels with one crossing, currents that speed movement, lighthouses that charge and fire, harbour gates that add to what passes through.
 - Name to follow from the theme ("Bridgeheads" stays the working title). The shortlist is to be checked against the App Store, Steam and trademarks before choosing. The bundle ID eu.tydewhatmay.bridgeheads can stay whatever the name.
+
+2026-12-13: Name: Saltways (chosen, pending a trademark check).
+- Web search 2026-12-13 found no game, app or mark called Saltways. Rejected: Tidewright (three tide games already use it, one on Google Play) and Causeway (a Steam game of that name, plus a studio and business apps).
+- Still to do before committing: EUIPO eSearch / TMview, USPTO, and a search in the App Store app itself.

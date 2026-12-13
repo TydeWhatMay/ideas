@@ -84,3 +84,9 @@ Each rule needs a written counter (how the player beats it) before it is built, 
 - Build 1 frustrations: linking took two or three tries, and troops could not be seen moving along a link. Build 2 fixed both (a drag now links within about twice the old distance, with a ring on the target tower; troops are white with a coloured ring). Lance: "That played better".
 - The core loop is fun enough to continue past the prototype. Rules 5 onward may now be built.
 - Next: Lance creates TydeWhatMay/bridgeheads on GitHub and the local repo is pushed; TestFlight waits on registering eu.tydewhatmay.bridgeheads and the App Store Connect app.
+
+2026-12-13: Theme decided: tides and islands (not war).
+- Towers become islands, links become causeways or ferry routes, troops become boats or walkers. Timed lanes are tides: a sandbar that floods and drains, readable without text.
+- Fits the existing Tidegate level and the TydeWhatMay name, and stands apart from the war games in this genre and from the reference game's look.
+- Rule ideas in this setting: rivers or channels with one crossing, currents that speed movement, lighthouses that charge and fire, harbour gates that add to what passes through.
+- Name to follow from the theme ("Bridgeheads" stays the working title). The shortlist is to be checked against the App Store, Steam and trademarks before choosing. The bundle ID eu.tydewhatmay.bridgeheads can stay whatever the name.
